@@ -7,4 +7,4 @@ These materials are provided as-is, without warranty of any kind, express or imp
 
 ## License
 
-This repository is licensed under the BSD 2-Clause License. See [LICENSE](/Users/erik/GitHub/personal-skills/LICENSE).
+This repository is licensed under the BSD 2-Clause License. See [LICENSE](LICENSE).
